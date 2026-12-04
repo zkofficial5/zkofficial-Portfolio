@@ -47,11 +47,14 @@ const otherProjects: OtherProject[] = [
     name: "AllSocIt",
     badge: "personal",
     tags: [
+      { name: "React Native", color: "#61DAFB" },
+      { name: "Expo", color: "#A0A0FF" },
       { name: "TypeScript", color: "#3178C6" },
-      { name: "Python", color: "#3776AB" },
+      { name: "FastAPI", color: "#009688" },
+      { name: "PostgreSQL", color: "#336791" },
     ],
     description:
-      "A Digital Storyteller's Toolkit — platform for content creators to craft, compose, and share digital stories with rich narrative capabilities.",
+      "A cross-platform iOS/Android app for writers and storytellers to simulate fictional social media universes — Twitter-style feeds, iMessage-style conversations, and a writing workspace. JWT + email OTP auth and a multi-universe data model. Currently in development.",
     github: "https://github.com/zkofficial5/AllSocIt",
   },
   {
@@ -84,6 +87,15 @@ const emwrapTags = [
   { name: "TypeScript", color: "#3178C6" },
   { name: "OpenAI API", color: "#10A37F" },
   { name: "MySQL", color: "#4479A1" },
+  { name: "Tailwind CSS", color: "#06B6D4" },
+];
+
+const vaultexTags = [
+  { name: "Python", color: "#3776AB" },
+  { name: "scikit-learn", color: "#F97316" },
+  { name: "FastAPI", color: "#009688" },
+  { name: "React 18", color: "#61DAFB" },
+  { name: "TypeScript", color: "#3178C6" },
   { name: "Tailwind CSS", color: "#06B6D4" },
 ];
 
@@ -331,6 +343,99 @@ const Projects = () => {
             </div>
             <TagList tags={emwrapTags} />
             <GithubLink href="https://github.com/zkofficial5/Emwrap" />
+          </div>
+        </motion.div>
+
+        {/* Vaultex — info left, image right */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.1 }}
+          viewport={{ once: true }}
+          className="rounded-2xl overflow-hidden border transition-all duration-300 flex flex-col lg:flex-row"
+          style={{ backgroundColor: "#111118", borderColor: "#2a2a36" }}
+          onMouseEnter={(e) => {
+            e.currentTarget.style.borderColor = "rgba(201,81,122,0.4)";
+            e.currentTarget.style.boxShadow = "0 0 30px rgba(201,81,122,0.1)";
+          }}
+          onMouseLeave={(e) => {
+            e.currentTarget.style.borderColor = "#2a2a36";
+            e.currentTarget.style.boxShadow = "none";
+          }}
+        >
+          {/* Info div */}
+          <div className="p-8 md:p-10 flex flex-col justify-center gap-4 lg:w-1/2">
+            <span
+              className="font-mono text-xs uppercase tracking-wider px-3 py-1 rounded-full border self-start"
+              style={{ borderColor: "#C9517A33", color: "#C9517A" }}
+            >
+              Personal Project
+            </span>
+            <div className="border-l-4 pl-4" style={{ borderColor: "#C9517A" }}>
+              <h3 className="font-display text-3xl md:text-4xl font-bold text-foreground">
+                Vaultex
+              </h3>
+            </div>
+            <div className="space-y-3">
+              <div>
+                <p
+                  className="text-sm font-bold mb-1"
+                  style={{ color: "#C9517A" }}
+                >
+                  Problem
+                </p>
+                <p className="font-body text-sm text-muted-foreground">
+                  Fraud makes up under 0.2% of card transactions, so naive
+                  models miss most of it — analysts need accurate, explainable
+                  detection they can act on in real time.
+                </p>
+              </div>
+              <div>
+                <p
+                  className="text-sm font-bold mb-1"
+                  style={{ color: "#06B6D4" }}
+                >
+                  Approach
+                </p>
+                <p className="font-body text-sm text-muted-foreground">
+                  Random Forest trained on 284,807 real anonymised transactions
+                  with SMOTE balancing, feature engineering, and GridSearchCV
+                  tuning — served through a JWT-secured FastAPI inference API
+                  and a React analyst dashboard.
+                </p>
+              </div>
+              <div>
+                <p
+                  className="text-sm font-bold mb-1"
+                  style={{ color: "#7C3AED" }}
+                >
+                  Impact
+                </p>
+                <p className="font-body text-sm text-muted-foreground">
+                  76.8% precision, recall, and F1 on unseen data with a 0.04%
+                  false alarm rate, sub-50ms inference, and feature-importance
+                  explanations on every prediction.
+                </p>
+              </div>
+            </div>
+            <TagList tags={vaultexTags} />
+            <GithubLink href="https://github.com/zkofficial5/Vaultex" />
+          </div>
+
+          {/* Image div */}
+          <div
+            className="lg:w-1/2 flex items-center justify-center p-6"
+            style={{ backgroundColor: "#111118" }}
+          >
+            <img
+              src="/assets/vaultex.png"
+              alt="Vaultex screenshot"
+              className="w-full h-auto rounded-xl"
+              style={{
+                border: "1px solid rgba(201,81,122,0.15)",
+                boxShadow: "0 8px 32px rgba(0,0,0,0.5)",
+              }}
+            />
           </div>
         </motion.div>
       </div>
