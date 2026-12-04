@@ -32,8 +32,8 @@ const achievements = [
   },
   {
     icon: Cpu,
-    title: "AI & PHP Developer Intern, MobileStyx",
-    desc: "LLM integrations and automated WhatsApp Business messaging",
+    title: "PHP Developer Intern, MobileStyx",
+    desc: "Backend development, with hands-on exposure to AI and messaging automation",
   },
   {
     icon: Briefcase,
