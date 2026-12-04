@@ -68,7 +68,7 @@ const Contact = () => {
       icon: Linkedin,
       label: "LinkedIn",
       value: "Zoya Khan",
-      href: "https://www.linkedin.com/in/zoya-khan",
+      href: "https://www.linkedin.com/in/zoya-khan-4785aa31b",
     },
     {
       icon: Mail,
@@ -174,7 +174,7 @@ const Contact = () => {
               className="font-body text-sm leading-relaxed"
               style={{ color: "rgba(255,255,255,0.5)" }}
             >
-              I'm open to freelance projects, collaborations, and internship
+              I'm open to freelance projects, collaborations, and new
               opportunities. Reach out and I'll get back to you within 48 hours.
             </p>
 
