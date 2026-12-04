@@ -34,7 +34,7 @@ const Footer = () => {
                 { icon: Github, href: "https://github.com/zkofficial5" },
                 {
                   icon: Linkedin,
-                  href: "https://www.linkedin.com/in/zoya-khan",
+                  href: "https://www.linkedin.com/in/zoya-khan-4785aa31b",
                 },
                 { icon: Mail, href: "mailto:zkofficial108@gmail.com" },
               ].map(({ icon: Icon, href }, i) => (
@@ -92,6 +92,7 @@ const Footer = () => {
             <div className="space-y-2">
               {[
                 "Web Development",
+                "AI-Powered Web Apps",
                 "Mobile App Development",
                 "Consulting",
                 "Freelance Projects",
