@@ -66,7 +66,7 @@ const Hero = () => {
           className="font-mono text-xs uppercase tracking-[0.25em] mb-4"
           style={{ color: "#C9517A" }}
         >
-          ✦ Full Stack Developer
+          ✦ Full Stack AI Engineer
         </motion.p>
 
         {/* Two-line italic tagline */}
