@@ -1,27 +1,27 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Award, GraduationCap, Briefcase, ScrollText } from "lucide-react";
+import { Award, Cpu, Briefcase, ScrollText } from "lucide-react";
 
-const codePhases = ["< Zoya />", "{ developer }", "// writer", "~ creator"];
+const codePhases = ["< Zoya />", "{ ai engineer }", "// writer", "~ creator"];
 
 const techTicker = [
-  "PHP",
+  "Python",
+  "FastAPI",
   "Laravel",
+  "PHP",
   "React",
   "TypeScript",
+  "OpenAI API",
+  "RAG",
+  "scikit-learn",
+  "LangChain",
   "MySQL",
-  "Python",
-  "Tailwind",
-  "Git",
+  "PostgreSQL",
   "n8n",
-  "Canva",
   "REST API",
-  "Blade",
-  "Composer",
+  "Docker",
+  "Git",
   "Postman",
-  "JavaScript",
-  "HTML",
-  "CSS",
 ];
 
 const achievements = [
@@ -31,9 +31,9 @@ const achievements = [
     desc: "Led 1000+ attendees, 30+ colleges — as VP for the event.",
   },
   {
-    icon: GraduationCap,
-    title: "Class Representative",
-    desc: "Elected all years of undergraduate program",
+    icon: Cpu,
+    title: "AI & PHP Developer Intern, MobileStyx",
+    desc: "LLM integrations and automated WhatsApp Business messaging",
   },
   {
     icon: Briefcase,
@@ -208,13 +208,14 @@ const About = () => {
             className="font-body leading-relaxed mb-6 text-base md:text-lg"
             style={{ color: "rgba(255,255,255,0.75)" }}
           >
-            I'm a full stack developer who builds on both ends of the stack— and
-            I build the same way I approach writing, with intention, structure,
-            and an eye for what someone actually needs. I care about the
-            details, in code and in craft. Clean architecture, thoughtful
-            design, and work that actually means something. So to sum it up; I
-            write code, prose, and the occasional argument that semicolons are
-            an art form.
+            I'm a full stack AI engineer who builds on both ends of the stack,
+            from the interface to the API and database, and into the
+            intelligence layer: LLM-powered features, RAG, and ML pipelines.
+            I've been freelancing for two years, and I build the same way I
+            approach writing, with intention, structure, and an eye for what
+            someone actually needs. I care about the details, in code and in
+            craft. So to sum it up; I write code, prose, and the occasional
+            argument that semicolons are an art form.
           </p>
 
           <div
