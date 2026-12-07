@@ -61,7 +61,7 @@ const About = () => {
   return (
     <section
       id="about"
-      className="py-28 px-6 md:px-16 relative z-[2]"
+      className="py-28 px-6 md:px-16 relative z-[2] overflow-hidden"
       style={{ background: "linear-gradient(to bottom, #0A0A0A, #0D0D14)" }}
     >
       {/* Blobs */}
@@ -82,14 +82,14 @@ const About = () => {
         }}
       />
 
-      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-14 items-center relative z-10">
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-14 items-center relative z-10">
         {/* LEFT: Animated code box — natural height, not square */}
         <motion.div
           initial={{ opacity: 0, x: -40 }}
           whileInView={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="flex flex-col gap-4"
+          className="flex flex-col gap-4 min-w-0"
         >
           {/* Cycling phrase card */}
           <div
@@ -197,6 +197,7 @@ const About = () => {
           whileInView={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
+          className="min-w-0"
         >
           <p
             className="font-mono text-xs uppercase tracking-[0.2em] mb-4"
