@@ -22,6 +22,9 @@ const techTicker = [
   "Docker",
   "Git",
   "Postman",
+  "C#",
+  "ASP.NET Core",
+  "SQL Server",
 ];
 
 const achievements = [
@@ -35,15 +38,21 @@ const achievements = [
     title: "PHP Developer Intern, MobileStyx",
     desc: "Backend development, with hands-on exposure to AI and messaging automation",
   },
+  // old card, uncomment this and remove the freelancing one to switch back
+  // {
+  //   icon: Briefcase,
+  //   title: "Internship, Infotech Prodigy",
+  //   desc: "Multiple project submissions",
+  // },
   {
     icon: Briefcase,
-    title: "Internship, Infotech Prodigy",
-    desc: "Multiple project submissions",
+    title: "2+ Years of Freelancing",
+    desc: "Client web apps, REST APIs and LLM-powered features",
   },
   {
     icon: ScrollText,
     title: "Certifications",
-    desc: "Python, AI, and emerging technologies",
+    desc: "Python, AI, and emerging technologies · The Green and AI workshop",
   },
 ];
 
